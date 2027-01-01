@@ -6,7 +6,7 @@ that solve real operational problems – from warehouse monitoring to staff sche
 - 🔭 Looking for a **junior full-stack developer role or internship**
 - 🛡️ **Cybersecurity studies** (20 ECTS, excellent grades): attacks & defense, penetration testing, security management
 - 🔌 Built REST APIs during my internship at Snacka
-- 📫 [LinkedIn]([https://www.linkedin.com/in/ellaperttula/]) · [elmalotus@gmail.com]
+- 📫 [LinkedIn](https://www.linkedin.com/in/ellaperttula/) · [elmalotus@gmail.com](mailto:elmalotus@gmail.com)
 
 ## Projects
 
@@ -17,7 +17,7 @@ and tracks heartbeats, queue age, batch job deadlines and synthetic test orders.
 **Result on a simulated week: 4/4 faults detected, 0 false alarms** (naive: 1/4, 26 false alarms).
 `Python` `pandas` `Streamlit` `Plotly`
 
-### 🧹 [Cleaning shift replacement](https://github.com/Loottori/siivousvuoro-demo)
+### 🧹 [Cleaning shift replacement](https://github.com/Loottori/siivousvuoro-demo) · [Live demo](https://loottori.github.io/siivousvuoro-demo/)
 When a cleaner calls in sick, the app suggests replacements based on qualifications,
 travel times and a scoring model – a tool for cleaning company supervisors.
 `React` `TypeScript` `Vite` `Vitest`
@@ -29,6 +29,6 @@ A calm daily gratitude journal, built as a web app and a native
 
 ## Tech
 
-**Languages:** Python · JavaScript · TypeScript · Kotlin · HTML/CSS · C#
+**Languages:** Python · JavaScript · TypeScript · Kotlin · HTML/CSS
 **Frameworks & tools:** React · Vite · Streamlit · pandas · Jetpack Compose · Git · REST APIs
 **Security:** penetration testing (Kali Linux) · SIEM / SOC analysis (Wazuh)
