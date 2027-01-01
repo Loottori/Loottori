@@ -6,7 +6,7 @@ that solve real operational problems – from warehouse monitoring to staff sche
 - 🔭 Looking for a **junior full-stack developer role or internship**
 - 🛡️ **Cybersecurity studies** (20 ECTS, excellent grades): attacks & defense, penetration testing, security management
 - 🔌 Built REST APIs during my internship at Snacka
-- 📫 [LinkedIn](https://www.linkedin.com/in/ellaperttula/) · [elmalotus@gmail.com](mailto:elmalotus@gmail.com)
+- 📫 [LinkedIn](https://www.linkedin.com/in/ellaperttula/) 
 
 ## Projects
 
